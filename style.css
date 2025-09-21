@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+a {
+    color: rgb(0, 4, 255);
+    text-decoration: none;
+}
